@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/banner.png" alt="Guntur Yaswanth — Full Stack Developer" width="100%" /></p>
+<p align="center"><img src="./assets/Banner_Git.jpeg" alt="Guntur Yaswanth — Full Stack Developer" width="100%" /></p>
 
 <div align="center">
 
