@@ -68,7 +68,6 @@ I'm a final-year engineering undergraduate based in Bengaluru focused on buildin
 
 ### Career, Certifications & Achievements
 
-- **Infosys Digital Specialist Engineer (DSE)** — Selected via HackWithInfy 2026
 - **NASSCOM Certifications** — Certified in industry-aligned technical modules (2026)
 - **YUKTI National Innovation Repository** — Submitted innovation project proposal (2026)
 - **Active Builder** — Developing full-stack, Android (`FlashcardQuizApp`), and n8n AI automation workflows (AI Podcast Generator & LinkedIn auto-publisher)
