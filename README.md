@@ -6,7 +6,7 @@
 
 **Full Stack Developer · AI & Automation · Software Engineering**
 
-B.Tech Information Science & Engineering at **NHCE, Bengaluru** · Selected for **Infosys DSE** (HackWithInfy 2026)
+B.Tech Information Science & Engineering at **NHCE, Bengaluru** · 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yaswanthccbpian)
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://personal-portfolio-navy-nine-15.vercel.app/)
@@ -20,7 +20,6 @@ B.Tech Information Science & Engineering at **NHCE, Bengaluru** · Selected for 
 
 I'm a final-year engineering undergraduate based in Bengaluru focused on building practical full-stack applications, AI-powered automation pipelines, and reliable backend systems.
 
-- Selected for **Infosys Digital Specialist Engineer (DSE)** through **HackWithInfy 2026**
 - Studying **B.Tech in Information Science & Engineering** at New Horizon College of Engineering (NHCE), Bengaluru
 - Building across **Python, Java, TypeScript, SQL**, and modern **AI / LLM workflows**
 - Interested in **Full Stack Development, Backend Engineering, QA Automation, Android Development, and Applied AI**
